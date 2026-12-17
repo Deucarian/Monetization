@@ -1,4 +1,4 @@
-# Deucarian Monetization
+# KernKit Monetization
 
 ## Typed definition workflow
 
@@ -10,7 +10,7 @@ and short caller scripts. Definitions can be edited as assets or editable C# dec
 work in code and Inspector dropdowns.
 
 
-`com.deucarian.monetization` defines SDK-free monetization primitives for Deucarian mobile game templates and products.
+`com.deucarian.monetization` defines SDK-free monetization primitives for KernKit mobile game templates and products.
 
 It owns placement IDs, rewarded and interstitial ad abstractions, no-op and mock providers, pacing policies, consent/availability gates, no-ads entitlement checks, and rewarded claim identity.
 
@@ -34,19 +34,19 @@ Use `#main` for stable package consumption and `#develop` when testing active pa
 
 ## When To Use This
 
-Use this package when you need SDK-free monetization placement abstractions, mock/no-op ad providers, pacing policies, entitlements, consent, and rewarded claim identity for Deucarian games.
+Use this package when you need SDK-free monetization placement abstractions, mock/no-op ad providers, pacing policies, entitlements, consent, and rewarded claim identity for games built with KernKits.
 
 Do not use this package to take ownership of capabilities outside its `AGENTS.md` boundary. Reusable behavior should stay with the package that owns that capability in the Package Registry governance docs.
 
 ## Quick Start
 
-1. Install the package through Deucarian Package Installer or Unity Package Manager using the URL above.
+1. Install the package through KernKit Package Installer or Unity Package Manager using the URL above.
 2. Let Unity finish resolving packages and compiling assemblies.
 3. Start from the package README sections above and the public runtime/editor APIs in this repository.
 
 ## Integrations
 
-This package has no direct Deucarian package dependencies.
+This package has no direct KernKit dependencies.
 
 Install optional companion packages only when their owned capability is needed by production code, samples, or tests.
 
@@ -66,7 +66,7 @@ git diff --check
 
 ## Troubleshooting
 
-- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required Deucarian dependencies are installed.
+- Package does not resolve: confirm the stable or development Git URL matches the Package Registry entry and that required KernKit dependencies are installed.
 - Unity compile errors after install: let Package Manager finish resolving dependencies, then check asmdef references against `package.json` dependencies.
 - Behavior appears to belong in another package: consult `AGENTS.md` and the Package Registry governance docs before moving or duplicating code.
 
